@@ -1,0 +1,7 @@
+INFO: Application Started
+INFO: User Login Success
+ERROR: Database Connection Failed
+WARNING: Retrying Connection
+ERROR: OOMKilled
+ERROR: CrashLoopBackOff
+INFO: Restarting Service
